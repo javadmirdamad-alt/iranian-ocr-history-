@@ -1,0 +1,7 @@
+{
+  "appId": "ir.ocr.history",
+  "appName": "تاریخچه OCR فارسی",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": { "androidScheme": "https" }
+}
